@@ -1,6 +1,0 @@
-numpy
-pandas
-openpyxl
-matplotlib
-python-pptx
-requests
